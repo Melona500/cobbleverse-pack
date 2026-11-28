@@ -1,0 +1,8 @@
+name = "LegendaryMonuments-Cobbleverse.jar"
+filename = "LegendaryMonuments-Cobbleverse.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/83775a55b4095936230912240d2cba6bf5f36c4e.jar"
+hash-format = "sha1"
+hash = "83775a55b4095936230912240d2cba6bf5f36c4e"

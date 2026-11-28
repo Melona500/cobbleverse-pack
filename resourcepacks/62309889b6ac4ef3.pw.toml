@@ -1,0 +1,8 @@
+name = "z DO NOT ENABLE z [Hydro Reanimodel - Credits Only].zip"
+filename = "z DO NOT ENABLE z [Hydro Reanimodel - Credits Only].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lYp6oiT3/versions/xNDcJiVo/Hydro%20Reanimodel%20Pack%201.02.zip"
+hash-format = "sha1"
+hash = "62309889b6ac4ef363966a75be8f74a430e7b5da"

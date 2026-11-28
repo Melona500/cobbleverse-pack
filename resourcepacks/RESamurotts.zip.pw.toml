@@ -1,0 +1,8 @@
+name = "RESamurotts.zip"
+filename = "RESamurotts.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zCsePAQj/versions/vVG059pg/RESamurotts.zip"
+hash-format = "sha1"
+hash = "09966e94e71bacddd2f60537d8f193aa5ac23788"

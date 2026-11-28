@@ -1,0 +1,20 @@
+{
+  "chance": 100,
+  "xpAmount": 1,
+  "simpleHarvest": false,
+  "curiosityMode": false,
+  "cropList": [
+    "Block{minecraft:potatoes}[age=7]",
+    "Block{minecraft:carrots}[age=7]",
+    "Block{minecraft:wheat}[age=7]",
+    "Block{minecraft:beetroots}[age=3]",
+    "Block{minecraft:nether_wart}[age=3]"
+  ],
+  "gatherList": [
+    "Block{minecraft:sweet_berry_bush}[age=3]",
+    "Block{minecraft:beehive}[honey_level=5]",
+    "Block{minecraft:bee_nest}[honey_level=5]",
+    "Block{minecraft:cave_vines}[berries=true]",
+    "Block{minecraft:cave_vines_plant}[berries=true]"
+  ]
+}

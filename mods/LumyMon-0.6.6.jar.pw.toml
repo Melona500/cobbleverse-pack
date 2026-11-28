@@ -1,0 +1,8 @@
+name = "LumyMon-0.6.6.jar"
+filename = "LumyMon-0.6.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/a1d68e62b761af10bdea259652be50d97b1d4e8e.jar"
+hash-format = "sha1"
+hash = "a1d68e62b761af10bdea259652be50d97b1d4e8e"

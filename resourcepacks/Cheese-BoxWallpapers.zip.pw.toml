@@ -1,0 +1,8 @@
+name = "Cheese-BoxWallpapers.zip"
+filename = "Cheese-BoxWallpapers.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MzJXcuh9/versions/bnXxNbYZ/Cheese-BoxWallpapers.zip"
+hash-format = "sha1"
+hash = "454409fc3d11539228075b0d5b887af33f8650d6"

@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-Hoenn-DP.zip"
+filename = "COBBLEVERSE-Hoenn-DP.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/b7bcf9d78c9c4dd877e27cca95f23b4ee2fe4417.zip"
+hash-format = "sha1"
+hash = "b7bcf9d78c9c4dd877e27cca95f23b4ee2fe4417"

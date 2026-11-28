@@ -1,0 +1,8 @@
+name = "z DO NOT ENABLE z [Pokemans - Credits Only].zip"
+filename = "z DO NOT ENABLE z [Pokemans - Credits Only].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GFYCh249/versions/YRMjzyUR/pokemans_v15_toxicCloud.zip"
+hash-format = "sha1"
+hash = "0fe76f67ba72fdf6327dc45f4390437d476474d3"

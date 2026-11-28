@@ -1,0 +1,8 @@
+name = "ftbultimine-cobblemon-compat-1.0.0.jar"
+filename = "ftbultimine-cobblemon-compat-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PbTAQA4c/versions/8dlppdYC/ftbultimine-cobblemon-compat-1.0.0.jar"
+hash-format = "sha1"
+hash = "ae7c27c6bc1a91d18be114b1628b37a109e95cfd"

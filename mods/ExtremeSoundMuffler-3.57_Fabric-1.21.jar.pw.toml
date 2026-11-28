@@ -1,0 +1,8 @@
+name = "ExtremeSoundMuffler-3.57_Fabric-1.21.jar"
+filename = "ExtremeSoundMuffler-3.57_Fabric-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5IIKsxiL/versions/XTqPji8i/ExtremeSoundMuffler-3.57_Fabric-1.21.jar"
+hash-format = "sha1"
+hash = "78d6626af92ae45929b23908fbcc93285180a045"

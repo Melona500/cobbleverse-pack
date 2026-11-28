@@ -1,0 +1,8 @@
+name = "SophisticatedSorter-fabric-1.21.1-1.1.1.jar"
+filename = "SophisticatedSorter-fabric-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2LPywrDb/versions/edH0Yg9N/SophisticatedSorter-fabric-1.21.1-1.1.1.jar"
+hash-format = "sha1"
+hash = "c139af692eae23a4471ee8da7d585fbbfc7f475a"

@@ -1,0 +1,8 @@
+name = "ExpOre-1.21.1-0.4.jar"
+filename = "ExpOre-1.21.1-0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1HwCh5vX/versions/REXdhwCd/ExpOre-1.21.1-0.4.jar"
+hash-format = "sha1"
+hash = "7e318f7f31f85349939b9f71a98906e0818cb6f0"

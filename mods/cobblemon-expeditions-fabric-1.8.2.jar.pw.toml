@@ -1,0 +1,8 @@
+name = "cobblemon-expeditions-fabric-1.8.2.jar"
+filename = "cobblemon-expeditions-fabric-1.8.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HtRy1shF/versions/qTi5HUVz/cobblemon-expeditions-fabric-1.8.2.jar"
+hash-format = "sha1"
+hash = "49bdd9ebc1f4c24a57b84f9fc8e5e1ef16e7fd5e"

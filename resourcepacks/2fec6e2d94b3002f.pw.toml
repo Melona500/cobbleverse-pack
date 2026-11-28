@@ -1,0 +1,8 @@
+name = "HydroReanimodel RP.zip"
+filename = "HydroReanimodel RP.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/2fec6e2d94b3002f9c2b1e3dd053f0888089259d.zip"
+hash-format = "sha1"
+hash = "2fec6e2d94b3002f9c2b1e3dd053f0888089259d"

@@ -1,0 +1,8 @@
+name = "SubtleEffects-fabric-1.21.1-1.15.3.jar"
+filename = "SubtleEffects-fabric-1.21.1-1.15.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4q8UOK1d/versions/MYSPMJrC/SubtleEffects-fabric-1.21.1-1.15.3.jar"
+hash-format = "sha1"
+hash = "cabc0dbecef5970b229e5918e2433b3a01f641e9"

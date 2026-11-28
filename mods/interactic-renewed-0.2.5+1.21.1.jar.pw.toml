@@ -1,0 +1,8 @@
+name = "interactic-renewed-0.2.5+1.21.1.jar"
+filename = "interactic-renewed-0.2.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BM12h14f/versions/jUBz1QPY/interactic-renewed-0.2.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "b7b2a9d7b7b20603b01eadf14d745f8bb8191189"

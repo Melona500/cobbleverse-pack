@@ -1,0 +1,8 @@
+name = "cobblemonintegrations-fabric-1.21.1-1.1.8.jar"
+filename = "cobblemonintegrations-fabric-1.21.1-1.1.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NPCfuUI4/versions/gy1AJCQB/cobblemonintegrations-fabric-1.21.1-1.1.8.jar"
+hash-format = "sha1"
+hash = "b7d37c92ab4958e720657018c58960535ff1335b"

@@ -1,0 +1,8 @@
+name = "z DO NOT ENABLE z [PlanetaCobblemon - Credits Only].zip"
+filename = "z DO NOT ENABLE z [PlanetaCobblemon - Credits Only].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B12Teeqk/versions/mdyB28R2/PlanetaCobblemonFreePack.zip"
+hash-format = "sha1"
+hash = "87a5f855fc8e4d7de01096125f413b3ab44d846a"

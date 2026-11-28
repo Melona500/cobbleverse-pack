@@ -1,0 +1,8 @@
+name = "EasyAnvils-v21.1.0-1.21.1-Fabric.jar"
+filename = "EasyAnvils-v21.1.0-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OZBR5JT5/versions/znaWBlgU/EasyAnvils-v21.1.0-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "c07d01e04a29d4adcee8ffeb14eb3290a279627e"

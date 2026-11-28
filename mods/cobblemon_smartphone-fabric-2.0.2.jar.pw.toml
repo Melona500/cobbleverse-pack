@@ -1,0 +1,8 @@
+name = "cobblemon_smartphone-fabric-2.0.2.jar"
+filename = "cobblemon_smartphone-fabric-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n2f1HbK8/versions/cTi5BnNq/cobblemon_smartphone-fabric-2.0.2.jar"
+hash-format = "sha1"
+hash = "40a76b38a23221ee39784ab456c7450658e53ed2"

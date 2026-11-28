@@ -1,0 +1,8 @@
+name = "cobblemon_spawn_alerts-fabric-1.13.2.jar"
+filename = "cobblemon_spawn_alerts-fabric-1.13.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/a0e9bd306cad57e08d36530c12a6f521468583f5.jar"
+hash-format = "sha1"
+hash = "a0e9bd306cad57e08d36530c12a6f521468583f5"

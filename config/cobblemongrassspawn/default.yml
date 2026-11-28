@@ -1,0 +1,75 @@
+version: 2.0.0
+encounterChance: 8.0
+encounterChanceSolid: 2.0
+encounterChanceWater: 4.0
+passthroughBlocks:
+- minecraft:short_grass
+- minecraft:tall_grass
+- minecraft:fern
+- minecraft:large_fern
+- minecraft:cave_vines_plant
+- minecraft:cave_vines
+- minecraft:vine
+- minecraft:twisting_vines
+- minecraft:warped_roots
+- minecraft:rose_bush
+- minecraft:dandelion
+- minecraft:poppy
+- minecraft:blue_orchid
+- minecraft:allium
+- minecraft:azure_bluet
+- minecraft:red_tulip
+- minecraft:orange_tulip
+- minecraft:pink_tulip
+- minecraft:white_tulip
+- minecraft:oxeye_daisy
+- minecraft:cornflower
+- minecraft:lily_of_the_valley
+- minecraft:torchflower
+- minecraft:pink_petals
+- minecraft:oak_sapling
+- minecraft:spruce_sapling
+- minecraft:birch_sapling
+- minecraft:jungle_sapling
+- minecraft:dark_oak_sapling
+- minecraft:acacia_sapling
+- minecraft:hanging_roots
+- minecraft:red_mushroom
+- minecraft:brown_mushroom
+- minecraft:crimson_fungus
+- minecraft:warped_fungus
+- minecraft:snow
+- minecraft:dead_bush
+solidBlocks:
+- minecraft:sand
+- minecraft:red_sand
+- minecraft:ice
+- minecraft:packed_ice
+- minecraft:blue_ice
+- minecraft:snow_block
+- minecraft:powder_snow
+- minecraft:soul_soil
+- minecraft:soul_sand
+- minecraft:netherrack
+- minecraft:nether_bricks
+shinyChance: 0.09765625
+shinyChanceWithLure: 0.1953125
+aspectChance: 2.0
+cooldown: 4.0
+autoStartBattles: true
+disableCobblemonSpawns: false
+manualEncounterDespawnDistance: 24.0
+repelIncenseRadius: 24
+typeLureWeightMultiplier: 3.0
+bucketWeights:
+  ultra-rare: 2.0
+  uncommon: 40.0
+  common: 100.0
+  rare: 10.0
+normalLureDuration: 360.0
+superLureDuration: 720.0
+maxLureDuration: 1800.0
+typeLureDuration: 1800.0
+normalRepelDuration: 360.0
+superRepelDuration: 720.0
+maxRepelDuration: 1800.0

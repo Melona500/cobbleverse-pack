@@ -1,0 +1,8 @@
+name = "ATMxMSD RP.zip"
+filename = "ATMxMSD RP.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/be3a2d3c7ebeb5887eedd72e1677728f2253a6db.zip"
+hash-format = "sha1"
+hash = "be3a2d3c7ebeb5887eedd72e1677728f2253a6db"

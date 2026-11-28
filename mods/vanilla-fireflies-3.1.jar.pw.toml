@@ -1,0 +1,8 @@
+name = "vanilla-fireflies-3.1.jar"
+filename = "vanilla-fireflies-3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dxiyDLYV/versions/5qSXJH5D/vanilla-fireflies-3.1.jar"
+hash-format = "sha1"
+hash = "e8cd12549094417a6b6ee0fe7097818f11d3d533"

@@ -1,0 +1,18 @@
+{
+  "expOre": {
+    "minExperience": 5,
+    "maxExperience": 20
+  },
+  "deepslateExpOre": {
+    "minExperience": 5,
+    "maxExperience": 20
+  },
+  "netherExpOre": {
+    "minExperience": 5,
+    "maxExperience": 20
+  },
+  "endExpOre": {
+    "minExperience": 5,
+    "maxExperience": 20
+  }
+}

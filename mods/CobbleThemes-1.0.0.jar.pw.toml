@@ -1,0 +1,8 @@
+name = "CobbleThemes-1.0.0.jar"
+filename = "CobbleThemes-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PAO12Ixe/versions/sFcPGEvh/CobbleThemes-1.0.0.jar"
+hash-format = "sha1"
+hash = "20802883f8a9467560d66e2764feb16afea2093a"

@@ -1,0 +1,8 @@
+name = "modccc-1.8.4.jar"
+filename = "modccc-1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/f3c6d56070ab520b26e64c9d641c181cb97ef135.jar"
+hash-format = "sha1"
+hash = "f3c6d56070ab520b26e64c9d641c181cb97ef135"

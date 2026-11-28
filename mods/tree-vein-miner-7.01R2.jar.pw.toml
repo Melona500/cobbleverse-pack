@@ -1,0 +1,8 @@
+name = "tree-vein-miner-7.01R2.jar"
+filename = "tree-vein-miner-7.01R2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wEhW4ceB/versions/U6hDhBLy/tree-vein-miner-7.01R2.jar"
+hash-format = "sha1"
+hash = "6d5d36e4cde56f51c108c09ccae58f11619462ae"

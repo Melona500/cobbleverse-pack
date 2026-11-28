@@ -1,0 +1,8 @@
+name = "Dragon Type.zip"
+filename = "Dragon Type.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5tIC3Q4d/versions/AcsqZEDV/Dragon%20Type.zip"
+hash-format = "sha1"
+hash = "a8a881730b1e060784782b1c6957180da71af3c6"

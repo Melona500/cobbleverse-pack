@@ -1,0 +1,131 @@
+{
+  "farming": {
+    "enableRainGrowthEffect": true,
+    "enableFireflies": true,
+    "rainGrowthMultiplier": 0.5,
+    "bigCropChance": 3,
+    "enableBonemealEffect": true,
+    "enableFertilizer": true,
+    "fertilizedSoilRange": 5,
+    "scarecrowGrowthInterval": 25,
+    "scarecrowRange": 8,
+    "wildCropDropChance": 60
+  },
+  "water": {
+    "waterSprinklerRange": 8,
+    "wellGroundwaterDepth": 6,
+    "wellRainFillChance": 17
+  },
+  "animals": {
+    "feedingTroughRange": 8,
+    "enableDogFoodTaming": true,
+    "enableCatTamingChance": true,
+    "enableHorseTaming": true,
+    "enableHorseEffects": true,
+    "enableChickenEffects": true,
+    "chickenCoopMaxChickens": 3,
+    "chickenCoopMaxEggs": 9,
+    "enableDogBegging": true,
+    "enableCatBegging": true,
+    "petBowlSearchRange": 16,
+    "feedingTimeMiddayStart": 5800,
+    "feedingTimeMiddayEnd": 6200,
+    "feedingTimeEveningStart": 11500,
+    "feedingTimeEveningEnd": 12500
+  },
+  "kitchen": {
+    "ironCleaverChops": 5,
+    "diamondCleaverChops": 3,
+    "netheriteCleaverChops": 1,
+    "cleaverHeadDrops": true,
+    "cookingExperience": true,
+    "cookingExperienceMultiplier": 1.0,
+    "animations": true
+  },
+  "infoTooltips": {
+    "needDungarees": false,
+    "showCuttingBoardInfo": true,
+    "showMincerInfo": true,
+    "showCraftingBowlInfo": true,
+    "showSiloInfo": true,
+    "showWaterSprinklerInfo": true,
+    "showScarecrowInfo": true
+  },
+  "effects": {
+    "chickenEffect": {
+      "chickenEffectTickInterval": 120,
+      "chickenEffectEggChance": 20,
+      "chickenEffectFeatherChance": 20
+    },
+    "feastEffect": {
+      "feastEffectSatiationInterval": 40,
+      "feastEffectSustenanceInterval": 200,
+      "feastEffectHealAmount": 1
+    },
+    "sustenanceEffect": {
+      "sustenanceEffectInterval": 200,
+      "sustenanceEffectHealAmount": 1,
+      "sustenanceEffectFoodIncrement": 1
+    },
+    "satiationEffect": {
+      "satiationEffectInterval": 40,
+      "satiationEffectHealAmount": 1
+    }
+  },
+  "food": {
+    "oatPancakeNutrition": 5,
+    "oatPancakeSaturationMod": 0.6,
+    "roastedCornNutrition": 5,
+    "roastedCornSaturationMod": 0.5,
+    "potatoWithRoastMeatNutrition": 7,
+    "potatoWithRoastMeatSaturationMod": 0.7,
+    "bakedLambHamNutrition": 8,
+    "bakedLambHamSaturationMod": 0.9,
+    "farmersBreakfastNutrition": 12,
+    "farmersBreakfastSaturationMod": 1.2,
+    "stuffedChickenNutrition": 8,
+    "stuffedChickenSaturationMod": 0.8,
+    "stuffedRabbitNutrition": 9,
+    "stuffedRabbitSaturationMod": 0.9,
+    "grandmothersStrawberryCakeNutrition": 4,
+    "grandmothersStrawberryCakeSaturationMod": 0.7,
+    "farmersBreadNutrition": 6,
+    "farmersBreadSaturationMod": 0.8,
+    "farmerSaladNutrition": 7,
+    "farmerSaladSaturationMod": 0.6,
+    "goulashNutrition": 8,
+    "goulashSaturationMod": 0.9,
+    "simpleTomatoSoupNutrition": 6,
+    "simpleTomatoSoupSaturationMod": 0.6,
+    "barleySoupNutrition": 5,
+    "barleySoupSaturationMod": 0.8,
+    "onionSoupNutrition": 7,
+    "onionSoupSaturationMod": 0.6,
+    "potatoSoupNutrition": 5,
+    "potatoSoupSaturationMod": 0.6,
+    "pastaWithOnionSauceNutrition": 6,
+    "pastaWithOnionSauceSaturationMod": 0.7,
+    "cornGritsNutrition": 6,
+    "cornGritsSaturationMod": 0.5,
+    "oatmealWithStrawberriesNutrition": 4,
+    "oatmealWithStrawberriesSaturationMod": 0.8,
+    "sausageWithOatPattyNutrition": 8,
+    "sausageWithOatPattySaturationMod": 0.9,
+    "lambWithCornNutrition": 8,
+    "lambWithCornSaturationMod": 0.8,
+    "beefPattyWithVegetablesNutrition": 6,
+    "beefPattyWithVegetablesSaturationMod": 0.8,
+    "barleyPattiesWithPotatoesNutrition": 5,
+    "barleyPattiesWithPotatoesSaturationMod": 0.9,
+    "baconWithEggsNutrition": 6,
+    "baconWithEggsSaturationMod": 0.7,
+    "chickenWrappedInBaconNutrition": 9,
+    "chickenWrappedInBaconSaturationMod": 0.9,
+    "cookedSalmonNutrition": 7,
+    "cookedSalmonSaturationMod": 0.9,
+    "cookedCodNutrition": 7,
+    "cookedCodSaturationMod": 0.9,
+    "roastedChickenNutrition": 5,
+    "roastedChickenSaturationMod": 0.8
+  }
+}

@@ -1,0 +1,8 @@
+name = "z DO NOT ENABLE z [Terralith - Credits Only].zip"
+filename = "z DO NOT ENABLE z [Terralith - Credits Only].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8oi3bsk5/versions/urbokcOc/Terralith_1.21_v2.5.8.zip"
+hash-format = "sha1"
+hash = "fc1349e387e480bec84c6813d1d75e85c3a5ac4f"

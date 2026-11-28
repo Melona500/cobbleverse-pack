@@ -1,0 +1,8 @@
+name = "AioStructures-4.9.4.jar"
+filename = "AioStructures-4.9.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fhlJH7f6/versions/iZ2zBRgw/AioStructures-4.9.4.jar"
+hash-format = "sha1"
+hash = "242abf8597b6be6989369491556e4766caefc30c"

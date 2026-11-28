@@ -1,0 +1,8 @@
+name = "!Cobbleverse Questsbook Resourcepack.zip"
+filename = "!Cobbleverse Questsbook Resourcepack.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/b63f9ae693fa555c468a8ee45ee9f004a143563a.zip"
+hash-format = "sha1"
+hash = "b63f9ae693fa555c468a8ee45ee9f004a143563a"

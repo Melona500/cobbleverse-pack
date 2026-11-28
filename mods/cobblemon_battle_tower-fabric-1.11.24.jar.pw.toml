@@ -1,0 +1,8 @@
+name = "cobblemon_battle_tower-fabric-1.11.24.jar"
+filename = "cobblemon_battle_tower-fabric-1.11.24.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/e47160066c49affbb895eb7f600f440e0dcb6350.jar"
+hash-format = "sha1"
+hash = "e47160066c49affbb895eb7f600f440e0dcb6350"

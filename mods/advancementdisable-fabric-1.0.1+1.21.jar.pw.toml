@@ -1,0 +1,8 @@
+name = "advancementdisable-fabric-1.0.1+1.21.jar"
+filename = "advancementdisable-fabric-1.0.1+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XIsVTmcm/versions/Txi9EkP3/advancementdisable-fabric-1.0.1%2B1.21.jar"
+hash-format = "sha1"
+hash = "32190447e74e705c799641d4a7392b396df63962"

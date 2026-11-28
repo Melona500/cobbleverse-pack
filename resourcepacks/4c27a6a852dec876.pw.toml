@@ -1,0 +1,8 @@
+name = "Emissive Cobbled Gems.zip"
+filename = "Emissive Cobbled Gems.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tKURDwGx/versions/SY552e1w/Emissive%20Cobbled%20Gems.zip"
+hash-format = "sha1"
+hash = "4c27a6a852dec876d5b2f63b9d66d3a220968594"

@@ -1,0 +1,8 @@
+name = "CIEL Modded - v1.2 [16x].zip"
+filename = "CIEL Modded - v1.2 [16x].zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/59EPB0Y6/versions/D8MNrVqB/CIEL%20Modded%20-%20v1.2%20%5B16x%5D.zip"
+hash-format = "sha1"
+hash = "166dce9eee51614cd82376bbe5059ac74f458fce"

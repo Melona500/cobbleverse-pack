@@ -1,0 +1,8 @@
+name = "EasyMagic-v21.1.4-1.21.1-Fabric.jar"
+filename = "EasyMagic-v21.1.4-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9hx3AbJM/versions/LLLfoeWJ/EasyMagic-v21.1.4-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "2131b964eafe376ff7e565cdae330a585e42d2e1"

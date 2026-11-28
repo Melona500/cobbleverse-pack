@@ -1,0 +1,8 @@
+name = "Reshinificator 5.1.zip"
+filename = "Reshinificator 5.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TolpDe1m/versions/MjvlKCxk/Reshinificator%205.1.zip"
+hash-format = "sha1"
+hash = "7b9b4c944415a6322d08f7225c9bde6097b1e980"

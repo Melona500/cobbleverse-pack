@@ -1,0 +1,8 @@
+name = "JigglyRadio.zip"
+filename = "JigglyRadio.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YLcccJCk/versions/tcx4Tjc6/JigglyRadio1.4.zip"
+hash-format = "sha1"
+hash = "a2afd8ba31b89d46feb30919808155783821119a"

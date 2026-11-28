@@ -1,0 +1,8 @@
+name = "auto-plant-crop-1.4.1.jar"
+filename = "auto-plant-crop-1.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EnpfhLw4/versions/zHYclcOu/auto-plant-crop-1.4.1.jar"
+hash-format = "sha1"
+hash = "6c8d4e673cf6ccc466ef033c39087d43403fda76"

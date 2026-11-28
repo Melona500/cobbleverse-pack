@@ -1,0 +1,8 @@
+name = "cobblemon-champions-addition-v2.3.1.jar"
+filename = "cobblemon-champions-addition-v2.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OefqSu48/versions/so8tqfUk/cobblemon-champions-addition-v2.3.1.jar"
+hash-format = "sha1"
+hash = "cd742f8d7d58bdfc653f06b6692dff0332446d9d"

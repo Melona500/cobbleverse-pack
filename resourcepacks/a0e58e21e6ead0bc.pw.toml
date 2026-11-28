@@ -1,0 +1,8 @@
+name = "z DO NOT ENABLE z [CavsCobbleMons - Credits Only].zip"
+filename = "z DO NOT ENABLE z [CavsCobbleMons - Credits Only].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2k9EDPO1/versions/j9azip42/CavsCobblemon1.4.zip"
+hash-format = "sha1"
+hash = "a0e58e21e6ead0bc7dc2103ba2feb0e1f70c7a9d"

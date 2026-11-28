@@ -1,0 +1,8 @@
+name = "Fresh Icons.zip"
+filename = "Fresh Icons.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u4iPx1Dr/versions/dVHdQVak/Icon%20Fresh%200.4.zip"
+hash-format = "sha1"
+hash = "b9ddfb4614220612c7492666db730393954435b8"

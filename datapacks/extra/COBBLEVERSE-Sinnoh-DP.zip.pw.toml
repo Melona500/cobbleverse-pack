@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-Sinnoh-DP.zip"
+filename = "COBBLEVERSE-Sinnoh-DP.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/7ae9cf56fbea687246cc750c51b570c085b8973a.zip"
+hash-format = "sha1"
+hash = "7ae9cf56fbea687246cc750c51b570c085b8973a"

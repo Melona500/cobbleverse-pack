@@ -1,0 +1,8 @@
+name = "block.properties"
+filename = "block.properties"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/3a9abf033bd414342aaa3e464430cd14113ae105.properties"
+hash-format = "sha1"
+hash = "3a9abf033bd414342aaa3e464430cd14113ae105"

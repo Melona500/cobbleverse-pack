@@ -1,0 +1,8 @@
+name = "ftb-library-fabric-2101.1.40.jar"
+filename = "ftb-library-fabric-2101.1.40.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/d548ddafa24d163aea634fd88d5f3608d4ec35a2.jar"
+hash-format = "sha1"
+hash = "d548ddafa24d163aea634fd88d5f3608d4ec35a2"

@@ -1,0 +1,8 @@
+name = "rad-gyms-fabric-0.5.2.jar"
+filename = "rad-gyms-fabric-0.5.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/882d339d68bee59c4c8c88b36364fcd0ffc68ac1.jar"
+hash-format = "sha1"
+hash = "882d339d68bee59c4c8c88b36364fcd0ffc68ac1"

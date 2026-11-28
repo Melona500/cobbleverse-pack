@@ -1,0 +1,8 @@
+name = "Terralith-DP.zip"
+filename = "Terralith-DP.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/fc1349e387e480bec84c6813d1d75e85c3a5ac4f.zip"
+hash-format = "sha1"
+hash = "fc1349e387e480bec84c6813d1d75e85c3a5ac4f"

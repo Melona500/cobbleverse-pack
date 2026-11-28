@@ -1,0 +1,8 @@
+name = "CobblemonPokeLoot 1.9.zip"
+filename = "CobblemonPokeLoot 1.9.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KP2IZrd5/versions/rs5R25uo/CobblemonPokeLoot%201.9.zip"
+hash-format = "sha1"
+hash = "0dd4958de9cd0177135c2a436087c1ccc6262320"

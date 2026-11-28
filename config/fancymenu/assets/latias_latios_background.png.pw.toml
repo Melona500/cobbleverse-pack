@@ -1,0 +1,8 @@
+name = "latias_latios_background.png"
+filename = "latias_latios_background.png"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/f42fb1c53551df96c31cf1ff17654c5034fe7ca9.png"
+hash-format = "sha1"
+hash = "f42fb1c53551df96c31cf1ff17654c5034fe7ca9"

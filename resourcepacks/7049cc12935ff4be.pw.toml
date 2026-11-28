@@ -1,0 +1,8 @@
+name = "Fresh Moves.zip"
+filename = "Fresh Moves.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/slufHzC2/versions/4uyHvhnf/-1.21.2%20Fresh%20Moves%20v3.1%20%28With%20Animated%20Eyes%29.zip"
+hash-format = "sha1"
+hash = "7049cc12935ff4be20173c908ad946f530861a4c"

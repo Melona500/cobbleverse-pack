@@ -1,0 +1,8 @@
+name = "berrypouch-fabric-1.21.1-0.6.2-beta.jar"
+filename = "berrypouch-fabric-1.21.1-0.6.2-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y7TzXi4L/versions/d0E5q1mI/berrypouch-fabric-1.21.1-0.6.2-beta.jar"
+hash-format = "sha1"
+hash = "2c8971ab12e7190e2ecf127d09a2f2a0e47cd756"

@@ -1,0 +1,8 @@
+name = "c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar"
+filename = "c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/145466a7dbb1b475f6fba9f58aeb72b5ca506608.jar"
+hash-format = "sha1"
+hash = "145466a7dbb1b475f6fba9f58aeb72b5ca506608"

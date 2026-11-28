@@ -1,0 +1,8 @@
+name = "stacksizetweaks-fabric-0.3.4+1.21.jar"
+filename = "stacksizetweaks-fabric-0.3.4+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NCBCzeM7/versions/P0dFv8nO/stacksizetweaks-fabric-0.3.4%2B1.21.jar"
+hash-format = "sha1"
+hash = "840bfa4f47e9c1fcaa8a649f4502c2b1ed7a4b7d"

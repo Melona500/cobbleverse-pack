@@ -1,0 +1,8 @@
+name = "CobblemonMoveDex-1.2.jar"
+filename = "CobblemonMoveDex-1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tWd2nw8o/versions/P6scgczb/CobblemonMoveDex-1.2.jar"
+hash-format = "sha1"
+hash = "fe68bbf05585893abe89a3c7c2ef535a0e827cbc"

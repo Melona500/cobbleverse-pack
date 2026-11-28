@@ -1,0 +1,8 @@
+name = "FrozenLib-2.2.4-mc1.21.1.jar"
+filename = "FrozenLib-2.2.4-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9KawNmQc/versions/GdadG0oj/FrozenLib-2.2.4-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "a50b9fe98350bde7e5493abc96af49b81d24107c"

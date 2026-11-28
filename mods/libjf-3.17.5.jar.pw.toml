@@ -1,0 +1,8 @@
+name = "libjf-3.17.5.jar"
+filename = "libjf-3.17.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WKwQAwke/versions/WRFFw4eh/libjf-3.17.5.jar"
+hash-format = "sha1"
+hash = "67c0111a22b4b058e6f08c1e607d8e9605612716"

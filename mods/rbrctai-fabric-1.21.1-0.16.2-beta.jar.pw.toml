@@ -1,0 +1,8 @@
+name = "rbrctai-fabric-1.21.1-0.16.2-beta.jar"
+filename = "rbrctai-fabric-1.21.1-0.16.2-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KWljXemF/versions/uIYkCTJB/rbrctai-fabric-1.21.1-0.16.2-beta.jar"
+hash-format = "sha1"
+hash = "5cb60ed768303a0be1d76da4162b91b62c0f4bcf"

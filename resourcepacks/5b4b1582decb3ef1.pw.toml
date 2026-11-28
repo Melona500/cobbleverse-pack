@@ -1,0 +1,8 @@
+name = "z DO NOT ENABLE z [CobbleMotion - Credits Only].zip"
+filename = "z DO NOT ENABLE z [CobbleMotion - Credits Only].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lIDAJAby/versions/R7qJrnqr/Cobblemotion%20v1.6.zip"
+hash-format = "sha1"
+hash = "5b4b1582decb3ef1b6ad74328b05e539208a7b7c"

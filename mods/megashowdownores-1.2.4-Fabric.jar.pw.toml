@@ -1,0 +1,8 @@
+name = "megashowdownores-1.2.4-Fabric.jar"
+filename = "megashowdownores-1.2.4-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UdwspEsp/versions/plyMsJ17/megashowdownores-1.2.4-Fabric.jar"
+hash-format = "sha1"
+hash = "41949f331b9e744cb24e84e525764a79555289c7"

@@ -1,0 +1,8 @@
+name = "PokeDiscs.zip"
+filename = "PokeDiscs.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xk007MaS/versions/De9pY2p7/Poke%20Discs%201.20.x.zip"
+hash-format = "sha1"
+hash = "f5421bb1a6bd1edecd00a4d1a0fdda2be27e3c11"

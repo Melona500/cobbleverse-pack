@@ -1,0 +1,8 @@
+name = "celestia-fabric-1.21.1-1.2.4.jar"
+filename = "celestia-fabric-1.21.1-1.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wNm4ZRCd/versions/Ru89DaIV/celestia-fabric-1.21.1-1.2.4.jar"
+hash-format = "sha1"
+hash = "5b1bb533a6e41c0c2b282f621b19dbabb866c697"

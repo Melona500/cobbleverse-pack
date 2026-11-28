@@ -1,0 +1,8 @@
+name = "COBBLEVERSE RP.zip"
+filename = "COBBLEVERSE RP.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/a0081584e267bbe05bb05e2d76122a07c7124357.zip"
+hash-format = "sha1"
+hash = "a0081584e267bbe05bb05e2d76122a07c7124357"

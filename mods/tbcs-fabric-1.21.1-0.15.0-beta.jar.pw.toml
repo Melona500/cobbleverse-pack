@@ -1,0 +1,8 @@
+name = "tbcs-fabric-1.21.1-0.15.0-beta.jar"
+filename = "tbcs-fabric-1.21.1-0.15.0-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NApIzVVy/versions/38O58pij/tbcs-fabric-1.21.1-0.15.0-beta.jar"
+hash-format = "sha1"
+hash = "8f1c7e2f1b9e7c9d58c9bae7da6857702fc713d5"

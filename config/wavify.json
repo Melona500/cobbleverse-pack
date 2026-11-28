@@ -1,0 +1,20 @@
+{
+  "enableOceanWaves": true,
+  "chunkRadius": 10,
+  "chunkUpdatesRescanAmount": 50,
+  "spawnDistance": 10,
+  "transparency": 1.0,
+  "applyTransparencyToFoam": false,
+  "colorSource": "BIOME",
+  "customColor": 4159204,
+  "biomeColorOverrides": "",
+  "enableWetOverlay": true,
+  "enableRiverWaves": true,
+  "riverWaveSpawnRadius": 32,
+  "riverWaveDensity": 0.3,
+  "riverWaveTravelBlocks": 15,
+  "waveYOffset": 0.0,
+  "shaderWaveYSink": -0.3,
+  "enableWaveSounds": true,
+  "waveSoundVolume": 1.0
+}

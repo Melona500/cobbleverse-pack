@@ -1,0 +1,8 @@
+name = "cobblemoncharms-1.8.0-fabric.jar"
+filename = "cobblemoncharms-1.8.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mHr1kQzr/versions/FaSXdmnZ/cobblemoncharms-1.8.0-fabric.jar"
+hash-format = "sha1"
+hash = "acd8da8ec65c770f67b2dfa44eed6970d93e8d1d"

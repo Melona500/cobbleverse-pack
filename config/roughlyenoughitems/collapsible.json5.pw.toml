@@ -1,0 +1,8 @@
+name = "collapsible.json5"
+filename = "collapsible.json5"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/b1012d6f174c37c7d588e69e1d4b10dc6fa9983b.json5"
+hash-format = "sha1"
+hash = "b1012d6f174c37c7d588e69e1d4b10dc6fa9983b"

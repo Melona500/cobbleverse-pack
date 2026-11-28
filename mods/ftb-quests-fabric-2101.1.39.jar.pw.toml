@@ -1,0 +1,8 @@
+name = "ftb-quests-fabric-2101.1.39.jar"
+filename = "ftb-quests-fabric-2101.1.39.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/c1281ff2403f979c5ce6f7eeeaed1397b5ef3a4e.jar"
+hash-format = "sha1"
+hash = "c1281ff2403f979c5ce6f7eeeaed1397b5ef3a4e"

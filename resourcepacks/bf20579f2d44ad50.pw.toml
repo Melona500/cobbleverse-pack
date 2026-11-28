@@ -1,0 +1,8 @@
+name = "Cobblemon WTBIT resource pack 1.2.0.zip"
+filename = "Cobblemon WTBIT resource pack 1.2.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xzS6oIUg/versions/Xnk9qSn8/Cobblemon%20WTBIT%20resource%20pack%201.2.0.zip"
+hash-format = "sha1"
+hash = "bf20579f2d44ad50cf6b6ace7fd66d32bd3d3728"

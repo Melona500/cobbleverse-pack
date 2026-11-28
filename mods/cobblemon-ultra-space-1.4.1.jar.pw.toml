@@ -1,0 +1,8 @@
+name = "cobblemon-ultra-space-1.4.1.jar"
+filename = "cobblemon-ultra-space-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Tojtoj2r/versions/bjrAHdFT/cobblemon-ultra-space-1.4.1.jar"
+hash-format = "sha1"
+hash = "606e275ab6eb7979756c282bf8b92ab19b09cfca"

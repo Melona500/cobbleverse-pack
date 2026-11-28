@@ -1,0 +1,8 @@
+name = "background.png"
+filename = "background.png"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/5395dbfc1856c3cfbd1e8797b7c2f5cc2d45d87b.png"
+hash-format = "sha1"
+hash = "5395dbfc1856c3cfbd1e8797b7c2f5cc2d45d87b"

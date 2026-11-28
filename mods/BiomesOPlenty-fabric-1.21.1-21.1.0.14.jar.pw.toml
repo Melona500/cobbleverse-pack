@@ -1,0 +1,8 @@
+name = "BiomesOPlenty-fabric-1.21.1-21.1.0.14.jar"
+filename = "BiomesOPlenty-fabric-1.21.1-21.1.0.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HXF82T3G/versions/fhyqphwv/BiomesOPlenty-fabric-1.21.1-21.1.0.14.jar"
+hash-format = "sha1"
+hash = "96fdc8f45f431803f03830c534bff171250ab8d1"

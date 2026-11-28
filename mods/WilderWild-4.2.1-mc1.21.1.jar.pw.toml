@@ -1,0 +1,8 @@
+name = "WilderWild-4.2.1-mc1.21.1.jar"
+filename = "WilderWild-4.2.1-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AtHRJSUW/versions/LGumUR4U/WilderWild-4.2.1-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "0c6b03e5d615720f91965a2dd16db912fcc7eb1e"

@@ -1,0 +1,36 @@
+{
+  "allowMovement": {
+    "com.cobblemon.mod.common.client.gui.battle.BattleGUI": true,
+    "xaero.map.gui.GuiMap": true,
+    "fr.harmex.cobbledollars.common.client.gui.screen.ShopScreen": true,
+    "fr.harmex.cobbledollars.common.client.gui.screen.BankScreen": true,
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": true,
+    "io.wispforest.accessories.client.gui.AccessoriesExperimentalScreen": true,
+    "com.github.flandre923.berrypouch.menu.screen.LargeBerryPouchScreen": true,
+    "xaero.common.gui.GuiWaypoints": true,
+    "com.cobblemon.mod.common.client.gui.pokedex.PokedexGUI": true,
+    "com.cobblemon.mod.common.client.gui.interact.wheel.InteractWheelGUI": true,
+    "com.cobblemon.mod.common.client.gui.interact.partyselect.PartySelectGUI": true,
+    "com.cobblemon.mod.common.client.gui.summary.Summary": true,
+    "net.kosmo.music.gui.JukeboxScreen": true,
+    "net.blay09.mods.waystones.client.gui.screen.WaystoneSelectionScreen": true,
+    "net.blay09.mods.waystones.client.gui.screen.WaystoneEditScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "com.cobblemon.mod.common.client.gui.pc.PCGUI": true
+  },
+  "hideBackground": {
+    "fr.harmex.cobbledollars.common.client.gui.screen.ShopScreen": true,
+    "fr.harmex.cobbledollars.common.client.gui.screen.BankScreen": true,
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": true,
+    "com.github.flandre923.berrypouch.menu.screen.LargeBerryPouchScreen": true,
+    "com.cobblemon.mod.common.client.gui.pokedex.PokedexGUI": true,
+    "com.cobblemon.mod.common.client.gui.interact.wheel.InteractWheelGUI": true,
+    "com.cobblemon.mod.common.client.gui.interact.partyselect.PartySelectGUI": true,
+    "com.cobblemon.mod.common.client.gui.summary.Summary": true,
+    "net.kosmo.music.gui.JukeboxScreen": true,
+    "net.blay09.mods.waystones.client.gui.screen.WaystoneSelectionScreen": true,
+    "net.blay09.mods.waystones.client.gui.screen.WaystoneEditScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "com.cobblemon.mod.common.client.gui.pc.PCGUI": true
+  }
+}

@@ -1,0 +1,8 @@
+name = "SimpleCopperPipes-mc1.21.1-2.0.6.jar"
+filename = "SimpleCopperPipes-mc1.21.1-2.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9r4ZkgSN/versions/OiCkwg79/SimpleCopperPipes-mc1.21.1-2.0.6.jar"
+hash-format = "sha1"
+hash = "5d28f297db0bb40d0f86372bf3deef06902c6b98"

@@ -1,0 +1,8 @@
+name = "cobblemon_ultra_wormholes-fabric-1.1.1.jar"
+filename = "cobblemon_ultra_wormholes-fabric-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/65VFUCys/versions/S1GhiigM/cobblemon_ultra_wormholes-fabric-1.1.1.jar"
+hash-format = "sha1"
+hash = "131ffb3890f77f499576c9e04ed0902e53a6787e"

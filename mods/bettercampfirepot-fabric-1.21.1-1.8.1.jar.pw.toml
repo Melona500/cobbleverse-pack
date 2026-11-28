@@ -1,0 +1,8 @@
+name = "bettercampfirepot-fabric-1.21.1-1.8.1.jar"
+filename = "bettercampfirepot-fabric-1.21.1-1.8.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iTqv0DeF/versions/Eb5Ngs0P/bettercampfirepot-fabric-1.21.1-1.8.1.jar"
+hash-format = "sha1"
+hash = "13869dfc333816d37be47c030ae969e12d13b821"

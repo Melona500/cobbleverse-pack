@@ -1,0 +1,8 @@
+name = "cobblemonpartsrefabricated-1.0.3.jar"
+filename = "cobblemonpartsrefabricated-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hwZMhblf/versions/MzyO8g3L/cobblemonpartsrefabricated-1.0.3.jar"
+hash-format = "sha1"
+hash = "b380845c5c3ae4ed53960eaa987483971c1df0cc"

@@ -1,0 +1,8 @@
+name = "refinedstorage-fabric-2.0.9.jar"
+filename = "refinedstorage-fabric-2.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KDvYkUg3/versions/PMoDGaFz/refinedstorage-fabric-2.0.9.jar"
+hash-format = "sha1"
+hash = "0be595b8c0d96010172df81a91fbb46e4f1a71db"

@@ -1,0 +1,8 @@
+name = "cobbleloots-fabric-1.21.1-2.5.0-alpha.3.jar"
+filename = "cobbleloots-fabric-1.21.1-2.5.0-alpha.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kcudYghD/versions/Y0rcUrf0/cobbleloots-fabric-1.21.1-2.5.0-alpha.3.jar"
+hash-format = "sha1"
+hash = "c6a6ead7614893fd3153a717fc048e5b7903e22b"

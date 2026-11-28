@@ -1,0 +1,8 @@
+name = "COBBLEVERSE Soundtrack.zip"
+filename = "COBBLEVERSE Soundtrack.zip"
+side = "both"
+
+[download]
+url = "https://github.com/Melona500/cobbleverse-pack/releases/download/files/4ee0d65983ef6c85b2789360f29a3d7055a6154b.zip"
+hash-format = "sha1"
+hash = "4ee0d65983ef6c85b2789360f29a3d7055a6154b"

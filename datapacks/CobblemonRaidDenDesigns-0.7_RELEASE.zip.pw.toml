@@ -1,0 +1,8 @@
+name = "CobblemonRaidDenDesigns-0.7_RELEASE.zip"
+filename = "CobblemonRaidDenDesigns-0.7_RELEASE.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ulsDecfN/versions/ZVfHEOps/CobblemonRaidDenDesigns-0.7_RELEASE.zip"
+hash-format = "sha1"
+hash = "f3320ee8e7aeda7ef871a72727532d7744f70e63"

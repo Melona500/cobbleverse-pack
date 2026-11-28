@@ -1,0 +1,8 @@
+name = "Stellar.View-1.21.1-0.5.3-Fabric.jar"
+filename = "Stellar.View-1.21.1-0.5.3-Fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Iairjv0A/versions/KXBFkVRh/Stellar.View-1.21.1-0.5.3-Fabric.jar"
+hash-format = "sha1"
+hash = "c1562f9746a7bb9cb1cb3cb045ba1c2ab504fefb"

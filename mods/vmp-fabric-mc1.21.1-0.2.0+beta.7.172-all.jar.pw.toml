@@ -1,0 +1,8 @@
+name = "vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar"
+filename = "vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wnEe9KBa/versions/VmlY7QTx/vmp-fabric-mc1.21.1-0.2.0%2Bbeta.7.172-all.jar"
+hash-format = "sha1"
+hash = "267975777ba52a23d4423a60e9288f9ce288344e"
