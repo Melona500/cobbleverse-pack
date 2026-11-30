@@ -1,0 +1,8 @@
+name = "refinedstorage-quartz-arsenal-fabric-1.0.8.jar"
+filename = "refinedstorage-quartz-arsenal-fabric-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gnwGOmBf/versions/SOkZVgzD/refinedstorage-quartz-arsenal-fabric-1.0.8.jar"
+hash-format = "sha1"
+hash = "3f8730e3b57c0a26eb872cb8217f51312b48c3ae"

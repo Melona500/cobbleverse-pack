@@ -6,7 +6,7 @@ hash = "04bee8e284ecc7ca1f66a8c439eeb6a5572fc0e6255fe6605a164dd659f14429"
 
 [[files]]
 file = "cobbleverse-pack.txt"
-hash = "333d89aa068c7ab9eb7fe7ba55387e02b26fafdcfa06b62d2e45e3d0a43c3b9a"
+hash = "7ac07fd87814a73947308b1c213e9df852eceab6c18e7c3df9d07b892c176b0d"
 
 [[files]]
 file = "config/EndRemastered-Fabric/Eyes/black_eye.json"
@@ -3153,8 +3153,12 @@ hash = "ccd3991e8cff9a80fc5d8201dfea68bb0d2b3550da10a7b1b0ec98bf26d29966"
 metafile = true
 
 [[files]]
+file = "mods/kr_facade-1.0.0.jar"
+hash = "501ba0339b754905299a83e20d886c9378705e04796838cc99f82644de36a433"
+
+[[files]]
 file = "mods/kr_keyprio-1.0.0.jar"
-hash = "e3fdd5bb04ac65df963d4fb7c21955c150f8d322b85a9169040da661ba548eee"
+hash = "18b09c8334cdd054c79cb062ec973291249c1be48362edd4ce380d19f0faed9a"
 
 [[files]]
 file = "mods/kr_pastureskin-1.0.0.jar"
@@ -3378,6 +3382,11 @@ metafile = true
 [[files]]
 file = "mods/refinedstorage-fabric-2.0.9.jar.pw.toml"
 hash = "5eaee43f400d90a18d18530d8bb8a5ed9bf395aa50f9dc2fd8857326887bbd10"
+metafile = true
+
+[[files]]
+file = "mods/refinedstorage-quartz-arsenal-fabric-1.0.8.jar.pw.toml"
+hash = "cdf222ee04af9fa357754558f8fe7b2d2653b262d18fbb9752cdb36069459b98"
 metafile = true
 
 [[files]]
@@ -3758,11 +3767,6 @@ hash = "5321833c2ec93f259ff5b6c402ffa0146a6eeca4f5e4d87f65477c4a829a634e"
 metafile = true
 
 [[files]]
-file = "resourcepacks/a41111f406f7b28b.pw.toml"
-hash = "c066eee65c2047c331a02a07f361d5ea6da23574521b1edbec221427819a32e8"
-metafile = true
-
-[[files]]
 file = "resourcepacks/a5a28e9c33f6dc21.pw.toml"
 hash = "cbbce29c408a947c797afdeae2efc55f55f785516d9d1fc09792e95da1b04771"
 metafile = true
@@ -3805,6 +3809,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/d4877aea86f2428b.pw.toml"
 hash = "fe2ac7af543bc45734601b7ba5487ce4c3a4a62ee6bba763193c5bfdeca71eda"
+metafile = true
+
+[[files]]
+file = "resourcepacks/e2e86197abd7a94e.pw.toml"
+hash = "bdc6a054117955e19089485d86bfff3adddeebb75c8210a3b1115723cf62f797"
 metafile = true
 
 [[files]]

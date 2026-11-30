@@ -1,12 +1,12 @@
 name = "코블버스 서버"
 author = "Melona500"
-version = "1.1.8"
+version = "1.1.9"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7dc6fbf5c1e16bc0d381f37d6ee95b16578156f88aabdd50edff8f07463458c4"
+hash = "176460fbd618d836deb9bbb83f3d33c281e7b40de55d99f2cc6e8e63ff291995"
 
 [versions]
 minecraft = "1.21.1"
