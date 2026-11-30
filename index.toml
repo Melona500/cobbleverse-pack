@@ -6,7 +6,7 @@ hash = "04bee8e284ecc7ca1f66a8c439eeb6a5572fc0e6255fe6605a164dd659f14429"
 
 [[files]]
 file = "cobbleverse-pack.txt"
-hash = "1c60df040a80b6d2e3f56442b17d127d8620cd773873e6e1353362f989b1deca"
+hash = "2f66e2158a2645e2455e374272c8deb113173dca586f9159f813519a50436c32"
 
 [[files]]
 file = "config/EndRemastered-Fabric/Eyes/black_eye.json"
@@ -3672,6 +3672,11 @@ hash = "a6c1fb968ced349f07c74671e8d34d641522f6e0da1e7d985d2f57b1119d0823"
 metafile = true
 
 [[files]]
+file = "resourcepacks/7d4f18a1beadb0f8.pw.toml"
+hash = "5c3ab1225f3b08b70396885408a1f993c2db007a8e5185f9a476335d23636c41"
+metafile = true
+
+[[files]]
 file = "resourcepacks/87a5f855fc8e4d7d.pw.toml"
 hash = "064a22b118333956c593e6d8d02e4513bf180cd2cec186019395b0b983bafdf1"
 metafile = true
@@ -3766,11 +3771,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/a86b33e6d4f782d4.pw.toml"
 hash = "8f53dec8b385be6e7d2938f10ac1fc0431641cb291fa8fa4b0c1f16b06778d52"
-metafile = true
-
-[[files]]
-file = "resourcepacks/b4c97bc8906d634b.pw.toml"
-hash = "a0b48ff85e9e3d74a722866ff0eb65eb8ba64524b21b70ccb1a6fbfebc090113"
 metafile = true
 
 [[files]]
