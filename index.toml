@@ -6,7 +6,7 @@ hash = "04bee8e284ecc7ca1f66a8c439eeb6a5572fc0e6255fe6605a164dd659f14429"
 
 [[files]]
 file = "cobbleverse-pack.txt"
-hash = "2f66e2158a2645e2455e374272c8deb113173dca586f9159f813519a50436c32"
+hash = "f2fb797db5b32c15ac4c67b2180b593bf46c768ba1d69971fecbef1d9afb1975"
 
 [[files]]
 file = "config/EndRemastered-Fabric/Eyes/black_eye.json"
@@ -3154,7 +3154,11 @@ metafile = true
 
 [[files]]
 file = "mods/kr_keyprio-1.0.0.jar"
-hash = "c3f2a6cadedcba849e30ee9c81e5824571a6016dda8cac55656f553b30669e15"
+hash = "e3fdd5bb04ac65df963d4fb7c21955c150f8d322b85a9169040da661ba548eee"
+
+[[files]]
+file = "mods/kr_pastureskin-1.0.0.jar"
+hash = "beccfaf2182e9218f430ed8ae375c634b01b249d68f0f4de787479fd24a568ae"
 
 [[files]]
 file = "mods/krypton-0.2.8.jar.pw.toml"
@@ -3672,11 +3676,6 @@ hash = "a6c1fb968ced349f07c74671e8d34d641522f6e0da1e7d985d2f57b1119d0823"
 metafile = true
 
 [[files]]
-file = "resourcepacks/7d4f18a1beadb0f8.pw.toml"
-hash = "5c3ab1225f3b08b70396885408a1f993c2db007a8e5185f9a476335d23636c41"
-metafile = true
-
-[[files]]
 file = "resourcepacks/87a5f855fc8e4d7d.pw.toml"
 hash = "064a22b118333956c593e6d8d02e4513bf180cd2cec186019395b0b983bafdf1"
 metafile = true
@@ -3806,6 +3805,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/ee0fce4ed8b046df.pw.toml"
 hash = "40ce1572ce68d83c20e0e1d3e2f68ea1d39ea20db780887b972111707c509066"
+metafile = true
+
+[[files]]
+file = "resourcepacks/f7db65c0041883fc.pw.toml"
+hash = "5340380af6b0831a83e9602784e29499741c01ce29aaf19c76cd7293dd11bd0f"
 metafile = true
 
 [[files]]
