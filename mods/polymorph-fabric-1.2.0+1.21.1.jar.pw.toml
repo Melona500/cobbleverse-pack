@@ -1,0 +1,8 @@
+name = "polymorph-fabric-1.2.0+1.21.1.jar"
+filename = "polymorph-fabric-1.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tagwiZkJ/versions/ZPMmgVne/polymorph-fabric-1.2.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "3de2e606ffc8b4071237de209df163456ad4922a"

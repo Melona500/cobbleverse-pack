@@ -1,0 +1,8 @@
+name = "KR 모드 번역.zip"
+filename = "KR 모드 번역.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Melona500/cobbleverse-pack/main/blobs/0abb983e97a083bf5224a69e342625dbc4ecda83"
+hash-format = "sha1"
+hash = "0abb983e97a083bf5224a69e342625dbc4ecda83"
