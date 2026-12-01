@@ -3158,7 +3158,7 @@ metafile = true
 
 [[files]]
 file = "mods/kr_keyprio-1.0.0.jar"
-hash = "18b09c8334cdd054c79cb062ec973291249c1be48362edd4ce380d19f0faed9a"
+hash = "6b2a9ba9d3d4a98d87efd07ad6ff1985378cee3a8a9cc9a0814c43a9881d65be"
 
 [[files]]
 file = "mods/kr_pastureskin-1.0.0.jar"
@@ -3807,13 +3807,13 @@ hash = "7e897f7b482a9ebc4355d180975ffac8a308aca72996dd9093fe1b7eb2a09127"
 metafile = true
 
 [[files]]
-file = "resourcepacks/c1f32b5b4489fbca.pw.toml"
-hash = "7d36d731ab0ed22b2300e6549862e3ae7c5d833c9fe5238b408463999b309679"
+file = "resourcepacks/d4877aea86f2428b.pw.toml"
+hash = "fe2ac7af543bc45734601b7ba5487ce4c3a4a62ee6bba763193c5bfdeca71eda"
 metafile = true
 
 [[files]]
-file = "resourcepacks/d4877aea86f2428b.pw.toml"
-hash = "fe2ac7af543bc45734601b7ba5487ce4c3a4a62ee6bba763193c5bfdeca71eda"
+file = "resourcepacks/e9af0dc53d5cc854.pw.toml"
+hash = "7e4e905c16b9dd29a13cdba1246e56ce1b72d2a18b1956ad97537e3cfb52bf19"
 metafile = true
 
 [[files]]
